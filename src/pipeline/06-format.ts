@@ -62,6 +62,7 @@ export function formatOutput(
       end: event.timeWindow?.end,
       allDay: event.timeWindow?.allDay,
       url: event.url,
+      description: event.description,
       accessory,
     };
   });
