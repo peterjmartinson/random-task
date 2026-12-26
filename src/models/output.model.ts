@@ -7,6 +7,7 @@ export interface AgendaEventOutput {
   end?: string; // ISO 8601 end timestamp (or YYYY-MM-DD for all-day)
   allDay?: boolean;
   url?: string;
+  description?: string;
   accessory?: string; // e.g. "Address: 104 Main St (15 min drive time. Leave by 02:15 PM)" or "Phone: (555) 012-3456"
 }
 

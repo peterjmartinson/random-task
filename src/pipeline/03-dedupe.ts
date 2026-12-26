@@ -78,6 +78,7 @@ function mergeItems(a: UnifiedItem, b: UnifiedItem): UnifiedItem {
     ...eventItem,
     type: isEvent ? 'event' : eventItem.type,
     url: eventItem.url || taskItem.url,
+    description: eventItem.description || taskItem.description,
     assignee: eventItem.assignee || taskItem.assignee,
     category: eventItem.category || taskItem.category,
     subtasks: mergedSubtasks.length > 0 ? mergedSubtasks : undefined,
